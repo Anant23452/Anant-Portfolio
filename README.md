@@ -1,36 +1,30 @@
-# 🌐 My Portfolio  
+# Anant — Earlier Portfolio
 
-Welcome to my personal **Portfolio Website**!  
-This is where I showcase my **projects, skills, and journey** as a Developer and Creative Engineer.  
+An earlier personal portfolio experiment built with HTML, CSS, JavaScript, and scroll/motion libraries. It collects project links, skills, imagery, and interactive visual effects.
 
-## 👋 About Me  
-Hi! I'm **Anant Kumar Patel**, a passionate developer currently studying at Rajkiya Engineering College, Ambedkar Nagar.  
-I love building **modern websites**, learning **backend development (Node.js)**, mastering **DSA in C++**, and sharing my progress on LinkedIn!  
+## Code map
 
-## ✨ Features  
-- 🎨 **Vibrant UI** – Built with **TailwindCSS** and styled using **eye-catching colors**  
-- 🌀 **Cool Animations** – Smooth scroll effects and motion powered by **GSAP**  
-- 📱 **Fully Responsive** – Looks stunning on desktop, tablet, and mobile  
-- 💼 **Project Showcase** – Highlighting my best work and GitHub repositories  
-- 🎯 **Skills Section** – Showcasing my tech stack with icons and animations  
-- 📩 **Contact Form** – Quick way to connect with me  
+- [index.html](<index.html>)
+- [style.css](<style.css>)
+- [script.js](<script.js>)
+- [Responsive](<Responsive>)
 
-## 🛠️ Tech Stack  
-- **Frontend:** HTML, CSS, TailwindCSS, JavaScript, GSAP  
-- **Backend (Coming Soon):** Node.js, Express.js  
-- **Version Control:** Git, GitHub  
-- **Hosting:** Hostinger  
+## Run locally
 
-## 🖌️ Design & Animation  
-- 🎨 **Color Palette:** Bright, modern, and engaging  
-- 🌀 **Animations:** Scroll-triggered reveals, smooth transitions, hover effects  
-- ⚡ **User Experience:** Fast, interactive, and visually exciting  
+~~~sh
+git clone https://github.com/Anant23452/Anant-Portfolio.git
+cd Anant-Portfolio
+python -m http.server 8000
+~~~
 
-## 📂 Folder Structure  
-```bash
-📦 portfolio  
- ┣ 📂 assets          # Images, icons, fonts  
- ┣ 📂 css             # Stylesheets  
- ┣ 📂 js              # JavaScript & GSAP animations  
- ┣ 📜 index.html      # Main page  
- ┗ 📜 README.md       # Project Documentation  
+Open http://localhost:8000. Any static HTTP server is suitable; no npm build is required. If the page loads fonts, images, or libraries from a CDN, those resources need network access.
+
+## Scope and credits
+
+This is an earlier iteration. For the current portfolio, see [Annt-last-Portfolio](https://github.com/Anant23452/Annt-last-Portfolio). The checked source has no contact-form backend; links and visual sections do not establish a messaging service.
+
+## Next improvement
+
+Consolidate repeated animation-library imports, verify project links, and test keyboard navigation and reduced motion.
+
+No automated browser or accessibility test suite is included. Check the actual page before making performance or accessibility claims.
